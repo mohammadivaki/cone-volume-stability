@@ -1,0 +1,54 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "cone-volume-stability"
+  description: "Lean 4 formalization of \"Stability of the cone-volume measure with near constant density\" (arXiv:2408.06172v2 / IMRN 2025)."
+  authors:
+    - "Mohammad N. Ivaki"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Stability of the cone-volume measure with near constant density"
+    authors:
+      - "Yingxiang Hu"
+      - "Mohammad N. Ivaki"
+    id: "https://arxiv.org/abs/2408.06172"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    year: 2025
+    url: "https://arxiv.org/abs/2408.06172"
+    source_category: "arxiv"
+    arxiv: "2408.06172"
+    arxiv_version: "v2"
+    submitted_date: "2024-08-12"
+    updated_date: "2025-03-01"
+    doi: "10.1093/imrn/rnaf062"
+    note: "source_tarball_sha256=c52eff69f962f29454eb15098c3e969b2e2b0da01269acda0a62cdb43945b15e; published verbatim in Int. Math. Res. Not. IMRN 2025(6), 1-9"
+
+classification:
+  arxiv:
+    - "math.DG"
+    - "math.AP"
+    - "math.MG"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+  - id: "https://github.com/TauCetiProject/TauCeti"
+    relationship: "builds-on"
+
+status:
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+fidelity:
+  divergences: "Four documented notes: (1) Remark 3.3 prose writes 'smaller than one' where the shifted-ball computation rules out exponents larger than one (1 < beta); (2) Proposition 3.5 tracks the exact relative spread 2*eps/(1-eps) <= 4*eps_0 rather than eps_0; (3) Theorem 4.1 formalizes the complete Section 4 proof for p in (-n-1, 0]; (4) Corollary 1.2 takes the cited [CFL22] Schauder/continuity uniqueness bridge as an explicit hypothesis CFL22UniquenessFromC0Bound. See README.md."

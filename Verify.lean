@@ -1,0 +1,42 @@
+import Papers.arxiv_2408_06172.Background
+import Papers.arxiv_2408_06172.Stability
+import Papers.arxiv_2408_06172.DiameterBound
+import Papers.arxiv_2408_06172.Uniqueness
+
+-- Section 2 & Lemma 3.1
+#print axioms Papers.arxiv_2408_06172.volume_real_eq_div_coneVolumeTotal
+#print axioms Papers.arxiv_2408_06172.innerSupportFun_shiftedBody_nonneg
+#print axioms Papers.arxiv_2408_06172.meanWidthHalf_shiftedBody_eq
+#print axioms Papers.arxiv_2408_06172.mul_integral_norm_sq_gradient_coneVolume_le
+
+-- Section 3: Proposition 3.2, Theorem 1.1, and Remark 3.3
+#print axioms Papers.arxiv_2408_06172.mul_integral_norm_sq_gradient_shifted_le
+#print axioms Papers.arxiv_2408_06172.mul_integral_norm_sq_mgradient_shifted_le
+#print axioms Papers.arxiv_2408_06172.sphereAvg_shifted_sub_avg_sq_le
+#print axioms Papers.arxiv_2408_06172.shifted_innerSupportFun_le_div_capConst_meanWidthHalf
+#print axioms Papers.arxiv_2408_06172.sphereAvg_shifted_sq_le
+#print axioms Papers.arxiv_2408_06172.l2Dist_normalizedBody_unitBall_sq_le
+#print axioms Papers.arxiv_2408_06172.l2Dist_normalizedBody_unitBall_le
+#print axioms Papers.arxiv_2408_06172.theorem_1_1_stability
+#print axioms Papers.arxiv_2408_06172.coneVolumeCentroid_vadd_unitBall
+#print axioms Papers.arxiv_2408_06172.l2Dist_normalizedBody_vadd_unitBall
+#print axioms Papers.arxiv_2408_06172.coneVolumeRatioSpread_vadd_unitBall
+#print axioms Papers.arxiv_2408_06172.not_forall_l2Dist_le_rpow_of_one_lt
+
+-- Section 3: Lemma 3.4, Proposition 3.5, and Corollary 1.2
+#print axioms Papers.arxiv_2408_06172.schneider_l2Dist_sq_ge
+#print axioms Papers.arxiv_2408_06172.exists_eps_upper_bound_innerSupportFun
+#print axioms Papers.arxiv_2408_06172.corollary_1_2_log_minkowski_uniqueness
+
+-- Section 4: Centro-affine identities, Lemmas 4.2-4.4, Theorem 4.1, and Intro Theorem
+#print axioms Papers.arxiv_2408_06172.integral_inner_mul_inner_gradient_div_gaussCurvature_eq
+#print axioms Papers.arxiv_2408_06172.integral_inner_gradient_mul_inner_div_innerSupportFun_coneVolume_eq
+#print axioms Papers.arxiv_2408_06172.integral_inner_mgradient_log_mul_inner_coneVolume_eq_zero
+#print axioms Papers.arxiv_2408_06172.integral_inner_mul_inner_coneVolume_eq_of_eq_rpow
+#print axioms Papers.arxiv_2408_06172.integral_innerSupportFun_mul_inner_coneVolume_eq_of_eq_rpow
+#print axioms Papers.arxiv_2408_06172.integral_norm_sq_mgradient_eq_shifted_add
+#print axioms Papers.arxiv_2408_06172.integral_norm_sq_mgradient_le_of_eq_rpow
+#print axioms Papers.arxiv_2408_06172.eq_closedUnitBall_of_gaussCurvature_eq_rpow
+#print axioms Papers.arxiv_2408_06172.theorem_4_1_uniqueness
+#print axioms Papers.arxiv_2408_06172.eq_closedUnitBall_of_gaussCurvature_eq_innerSupportFun
+#print axioms Papers.arxiv_2408_06172.closedUnitBall_gaussCurvature_eq_rpow
