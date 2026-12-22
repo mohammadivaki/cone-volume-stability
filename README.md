@@ -1,6 +1,6 @@
 # Stability of the Cone-Volume Measure With Near Constant Density (Lean 4)
 
-A Lean 4 formalization (following the Google DeepMind [`formal-papers`](https://github.com/google-deepmind/formal-papers) style and `PaperLib` conventions) of:
+A Lean 4 formalization of:
 
 > **Yingxiang Hu, Mohammad N. Ivaki**,
 > *Stability of the cone-volume measure with near constant density*,
